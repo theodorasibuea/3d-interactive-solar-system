@@ -1,0 +1,6 @@
+{
+  "name": "Interactive 3D Solar System Simulation",
+  "description": "Simulasi interaktif tata surya 3D berbasis WebGL dan Three.js yang memvisualisasikan Matahari, delapan planet, transformasi geometris (translasi, rotasi, skala), pemetaan tekstur prosedural, dan arsitektur Scene Graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
